@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodBoost | Happiness Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌈 MoodBoost</h1>
+    <p>Your little corner of happiness!</p>
+</header>
+
+<main>
+    <section class="hero">
+        <h2>How are you feeling today?</h2>
+        <p>Choose your mood and spread some positivity!</p>
+
+        <div class="moods">
+            <button onclick="showMood('Happy 😍')">😍 Happy</button>
+            <button onclick="showMood('Sad 🥺')">🥺 Sad</button>
+            <button onclick="showMood('Excited 🤩')">🤩 Excited</button>
+            <button onclick="showMood('Sleepy 😴')">😴 Sleepy</button>
+        </div>
+
+        <h3 id="moodResult">Your mood will appear here!</h3>
+    </section>
+
+    <section class="quote">
+        <h2>✨ Daily Motivation</h2>
+        <p id="quoteText">Believe in yourself. You are amazing!</p>
+        <button onclick="newQuote()">New Quote</button>
+    </section>
+
+    <section class="fun">
+        <h2>😂 Need a Laugh?</h2>
+        <p id="jokeText">Click below for a little laughter!</p>
+        <button onclick="newJoke()">Make Me Laugh</button>
+    </section>
+</main>
+
+<footer>
+    <p>Made with ❤️ | MoodBoost 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
